@@ -1,7 +1,0 @@
-/* Add manage images button to the form */
-<div class="mb-3">
-    <a href="admin_product_images.php?product_id=<?php echo $product_id; ?>" 
-       class="btn btn-info">
-        <i class="bi bi-images"></i> Manage Product Images
-    </a>
-</div>
